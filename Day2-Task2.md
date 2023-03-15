@@ -213,5 +213,5 @@ At the end of the workflow, the output will be a set of PDF files representing h
 You can run it as follows:
 
 ```
-snakemake -c 1 --configfile config.yaml
+snakemake --configfile config.yaml --profile profile
 ```
