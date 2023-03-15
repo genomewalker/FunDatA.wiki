@@ -1,7 +1,6 @@
 ### A simple BASH script to count words and characters
 
-> Source: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise1 
-> 
+> Source: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise1  
 > Data: https://github.com/genomewalker/FunDatA/tree/main/data/count
 
 This Bash script takes an input file as a command-line argument, counts the number of words and characters in the file, and outputs the results to the console. If the input file does not exist, is empty, or there is an error while counting the words and characters, the script displays an appropriate error message to the user. 
