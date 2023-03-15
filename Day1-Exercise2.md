@@ -10,13 +10,12 @@ This is a Bash script that takes command-line arguments, runs Bowtie2 to map rea
 <img src="images/mapping-sort.png" width=100% height=100%>
 </p>
 
-
 <details>
   <summary>Click to get the code used to generate the image!</summary>
-    Paste this code in [Mermaid](https://mermaid.live)
+    Paste this code in the  <a href="https://mermaid.live/edit" target="_blank">Mermaid</a> Editor
 
   
-    ```
+```
     graph TD
     A[Input files] --> B{Command line arguments}
     B -->|index| C(index)
@@ -30,11 +29,12 @@ This is a Bash script that takes command-line arguments, runs Bowtie2 to map rea
     I --> J{Sort with Samtools}
     J --> K{Clean up intermediate files}
     K --> L[Output BAM file]
-    ```
+```
 
 </details>
 
 
+<br />
 
 
 Let's go through the script step by step to understand what it does and how it works.
@@ -102,7 +102,7 @@ Are you comfortable with the concept of sorting a BAM file? Do you have any ques
     samtools sort -@ "${threads}" -o "${bam_file}" "${bam_mapped_file}"
     ```
 
-4. **Cleaning up intermediate files.** This step removes any intermediate files generated during the previous steps, leaving only the final sorted BAM file.
+1. **Cleaning up intermediate files.** This step removes any intermediate files generated during the previous steps, leaving only the final sorted BAM file.
    
     ```bash
     # Clean up intermediate files
