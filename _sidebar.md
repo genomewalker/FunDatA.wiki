@@ -3,5 +3,5 @@
   - [Introduduction to Git](Introduction-to-Git)
   - Workflows using BASH
 - Day 2
-  - [Excersise 1](Day2:-Exercise1): Writing a simple workflow
+  - [Excersise 1](Day2-Exercise1): Writing a simple workflow
   - [Excersise 2](Day2-Exercise2): Writing a More Complex Workflow
