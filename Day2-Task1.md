@@ -1,7 +1,7 @@
 ## Writing a Simple Snakemake Workflow.
 
-> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day2/exercise1  
-> **Data**: https://github.com/genomewalker/FunDatA/tree/main/day2/exercise1/data  
+> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day2/task1  
+> **Data**: https://github.com/genomewalker/FunDatA/tree/main/day2/task/data  
 > **Environment**: snakemake
 
 

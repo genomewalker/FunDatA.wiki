@@ -1,8 +1,8 @@
 
 
-## Exercise 2: Writing a More Complex Workflow
+## Writing a More Complex Workflow
 
-> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day2/exercise2  
+> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day2/task2  
 > **Data**: The workflow downloads the necessary data 
 > **Environment**: snakemake
 
@@ -16,7 +16,7 @@ After the `select_by_country` rule has created a CSV file for each country, the 
 
 Finally, the `convert_to_pdf` rule converts the resulting SVG files to PDF format. The `plot_histogram` rule creates an SVG file for each country, and the `convert_to_pdf` rule takes each SVG file as input and creates a PDF file with the same name.
 
-The repository for this exercise contains the following files:
+The repository for this task contains the following files:
 ```
 ├── config.yaml
 ├── envs

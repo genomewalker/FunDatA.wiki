@@ -1,6 +1,6 @@
 ### A BASH script to map reads using Bowtie2
 
-> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise2  
+> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day1/task2  
 > **Data**: https://github.com/genomewalker/FunDatA/tree/main/data/mapping  
 > **Environment**: fundata
 

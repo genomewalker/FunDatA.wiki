@@ -1,6 +1,6 @@
 ### A simple BASH script to count words and characters
 
-> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise1  
+> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day1/task1  
 > **Data**: https://github.com/genomewalker/FunDatA/tree/main/data/count  
 > **Environment**: fundata
 

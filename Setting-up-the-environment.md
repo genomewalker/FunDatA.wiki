@@ -58,7 +58,7 @@ Replace `user` with your username on the remote server, and `<remote server>` wi
 Congratulations, you have now installed Visual Studio Code, added basic extensions for Git, Bash, and Snakemake, and configured it to work remotely with SSH using a public key!
 
 ### Conda environments
-We have two different [Conda](https://docs.conda.io/en/latest/) environments on the cloud that we will be using. By default, the `fundata` environment is activated, and it contains all the necessary programs for the exercises. The second environment is called `snakemake`, and it has all the tools needed for the Snakemake hands-on sessions. To activate the snakemake environment, you can use the following command:
+We have two different [Conda](https://docs.conda.io/en/latest/) environments on the cloud that we will be using. By default, the `fundata` environment is activated, and it contains all the necessary programs for the tasks. The second environment is called `snakemake`, and it has all the tools needed for the Snakemake hands-on sessions. To activate the snakemake environment, you can use the following command:
 
 ```bash
 conda activate snakemake
