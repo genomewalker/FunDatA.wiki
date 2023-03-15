@@ -12,7 +12,7 @@ This is a Bash script that takes command-line arguments, runs Bowtie2 to map rea
 
 <details>
   <summary>Click to get the code used to generate the image!</summary>
-    Paste this code in the  <a href="https://mermaid.live/edit" target="_blank">Mermaid</a> Editor
+    Paste this code into the  <a href="https://mermaid.live/edit" target="_blank">Mermaid</a> Editor
 
   
 ```
