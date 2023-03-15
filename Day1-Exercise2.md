@@ -10,6 +10,33 @@ This is a Bash script that takes command-line arguments, runs Bowtie2 to map rea
 <img src="images/mapping-sort.png" width=100% height=100%>
 </p>
 
+
+<details>
+  <summary>Click to get the code used to generate the image!</summary>
+    Paste this code in [Mermaid](https://mermaid.live)
+
+  
+    ```
+    graph TD
+    A[Input files] --> B{Command line arguments}
+    B -->|index| C(index)
+    B -->|reads| D(reads)
+    B -->|threads| E(threads)
+    C --> F[Reference index]
+    D --> G[Input reads]
+    E -->|Default: 2| H[Number of threads]
+    F -->|Required| I{Map reads with Bowtie2}
+    G --> I
+    I --> J{Sort with Samtools}
+    J --> K{Clean up intermediate files}
+    K --> L[Output BAM file]
+    ```
+
+</details>
+
+
+
+
 Let's go through the script step by step to understand what it does and how it works.
 
 1. **Input validation and argument parsing.** This step checks the user input to make sure all required arguments are present, and that the specified files and options are valid. It also sets default values for any optional arguments that were not specified.
