@@ -1,5 +1,5 @@
 - Day 1
-  - Setting up the environment
+  - [Setting up the environment](Setting-up-the-environment)
   - [Introduduction to Git](Introduction-to-Git)
   - Workflows using BASH
 - Day 2
