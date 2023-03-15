@@ -1,6 +1,7 @@
 ### A simple BASH script to count words and characters
 
 > Source: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise1
+> Data: https://github.com/genomewalker/FunDatA/tree/main/data/count
 
 This Bash script takes an input file as a command-line argument, counts the number of words and characters in the file, and outputs the results to the console. If the input file does not exist, is empty, or there is an error while counting the words and characters, the script displays an appropriate error message to the user. 
 
@@ -122,11 +123,11 @@ You can execute the script as follows:
 
 1. Set the script to be executable
     ```bash
-    chmod +x counts.sh
+    chmod +x count.sh
     ```
 2. Then do:
    ```bash
-   ./counts.sh data/example1.txt
+   ./count.sh data/example1.txt
     ```
 
 
@@ -135,7 +136,7 @@ You can execute the script as follows:
 If we would like to process multiple files in a folder named data, we can achieve this by using a `for` loop in Bash to iterate over all the files in the directory and execute the script for each file individually. Here's how you can do it:
 
 ```bash
-for file in data/example*txt; do ./counts.sh "${file}"; done
+for file in data/example*txt; do ./count.sh "${file}"; done
 ```
 This command will iterate over all the files in the `data` directory and execute the script for each file individually, passing the file path as an argument to the script. The script will process each file and output the results to the console.
 

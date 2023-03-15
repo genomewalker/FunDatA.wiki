@@ -1,3 +1,9 @@
+### A BASH script to map reads using Bowtie2
+
+> Source: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise2
+> Data: https://github.com/genomewalker/FunDatA/tree/main/data/mapping
+
+
 This is a Bash script that takes command-line arguments, runs Bowtie2 to map reads, sorts the resulting BAM file with Samtools, and cleans up intermediate files. 
 
 <p align="center">
@@ -75,3 +81,9 @@ Are you comfortable with the concept of sorting a BAM file? Do you have any ques
     # Clean up intermediate files
     rm  -rf "${bam_mapped_file}"
     ```
+
+We can call this script as follows:
+
+```
+./ mapping-and-sorting.sh -r ../../data/mapping/sample1.fq.gz -i ../../data/mapping/SRS121011 -t 2
+```
