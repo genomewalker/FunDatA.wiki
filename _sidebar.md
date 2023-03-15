@@ -1,8 +1,8 @@
 - Day 1
   - [Setting up the environment](Setting-up-the-environment)
   - [Introduduction to Git](Introduction-to-Git)
-  - [Excersise 1](Day1-Exercise1): Writing a simple BASH script
-  - [Excersise 2](Day1-Exercise1): Writing a More Complex BASH script
+  - [Excercise 1](Day1-Exercise1): Writing a simple BASH script
+  - [Excercise 2](Day1-Exercise1): Writing a More Complex BASH script
 - Day 2
-  - [Excersise 1](Day2-Exercise1): Writing a simple workflow
-  - [Excersise 2](Day2-Exercise2): Writing a More Complex Workflow
+  - [Excercise 1](Day2-Exercise1): Writing a simple workflow
+  - [Excercise 2](Day2-Exercise2): Writing a More Complex Workflow
