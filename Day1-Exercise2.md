@@ -2,7 +2,7 @@ This is a Bash script that takes command-line arguments, runs Bowtie2 to map rea
 
 
 <p align="center">
-<img src="images/mapping-sort.png" width=100% height=50%>
+<img src="images/mapping-sort.png" width=100% height=100%>
 </p>
 
 
