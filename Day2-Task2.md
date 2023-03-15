@@ -3,7 +3,7 @@
 ## Writing a More Complex Workflow
 
 > **Source**: https://github.com/genomewalker/FunDatA/tree/main/day2/task2  
-> **Data**: The workflow downloads the necessary data 
+> **Data**: The workflow downloads the necessary data  
 > **Environment**: snakemake
 
 This Snakemake workflow is designed to process a CSV file containing population data for cities around the world, and create a histogram of population sizes for each country. The workflow is broken down into several rules, each of which performs a specific task, such as downloading the data, selecting data for a specific country, plotting a histogram, and converting the plot to a PDF format.
@@ -209,3 +209,9 @@ The input files are SVG files produced by the `plot_histogram` rule. The output 
 When executed, Snakemake will first run the `download_data` rule to download the required CSV file. Then, it will execute the `select_by_country` rule for each country specified in the `config.yaml` file, creating a CSV file for each country in the `by-country` directory. Next, it will execute the `plot_histogram` rule for each of these CSV files, creating a histogram for each country in the plots directory. Finally, it will execute the `convert_to_pdf` rule for each SVG file, converting them to PDF format in the same directory.
 
 At the end of the workflow, the output will be a set of PDF files representing histograms of population data for each country specified in the `config.yaml` file.
+
+You can run it as follows:
+
+```
+snakemake -c 1 --configfile config.yaml
+```

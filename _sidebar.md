@@ -6,4 +6,4 @@
 - Day 2
   - [Task 1](Day2-Task1): Writing a simple workflow
   - [Task 2](Day2-Task2): Writing a More Complex Workflow
-  - 
+  - [Task3](Day2-Task3): Mapping reads using Bowtie2

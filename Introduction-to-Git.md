@@ -209,3 +209,67 @@ In general, it's a good idea to use `git fetch` to update your local repository 
 
 
 This is just a brief introduction to Git, but it should be enough to get you started with using it for your projects. As you become more comfortable with Git, you can explore its many other features and commands to improve your workflow and collaborate with others more effectively.
+
+
+### Course repository
+
+Let's clone the course repository where we will find all the scripts, workflows and data.
+
+```
+cd
+git clone https://github.com/genomewalker/FunDatA.git
+cd FunDatA
+```
+
+The folder should have the following structure:
+```
+.
+├── data
+│   ├── count
+│   │   ├── error.txt
+│   │   ├── example1.txt
+│   │   ├── example2.txt
+│   │   ├── example3.txt
+│   │   ├── example4.txt
+│   │   └── example5.txt
+│   └── mapping
+│       ├── sample1.fq.gz
+│       ├── sample2.fq.gz
+│       ├── SRS121011.1.bt2
+│       ├── SRS121011.2.bt2
+│       ├── SRS121011.3.bt2
+│       ├── SRS121011.4.bt2
+│       ├── SRS121011.fasta
+│       ├── SRS121011.rev.1.bt2
+│       └── SRS121011.rev.2.bt2
+├── day1
+│   ├── task1
+│   │   └── count.sh
+│   └── task2
+│       └── mapping-and-sorting.sh
+├── day2
+│   ├── task1
+│   │   ├── config.yaml
+│   │   ├── data
+│   │   │   ├── sample1.txt
+│   │   │   ├── sample2.txt
+│   │   │   └── sample3.txt
+│   │   ├── scripts
+│   │   │   ├── preprocess_data.py
+│   │   │   └── process_data.py
+│   │   └── Snakefile
+│   ├── task2
+│   │   ├── config.yaml
+│   │   ├── envs
+│   │   │   ├── matplotlib.yaml
+│   │   │   └── xsv.yaml
+│   │   ├── profile
+│   │   │   └── config.yaml
+│   │   ├── scripts
+│   │   │   └── plot-hist.py
+│   │   └── Snakefile
+│   └── task3
+│       ├── Snakefile
+│       └── Snakefile-wrapper
+└── README.md
+```
