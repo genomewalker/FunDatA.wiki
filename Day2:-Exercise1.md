@@ -1,3 +1,4 @@
+# Writing a Simple Workflow.
 Once you have Snakemake installed, you can write your first workflow. A workflow in Snakemake is defined using a Snakefile, which is a text file that contains a set of rules. Each rule describes a step in the workflow, along with its input files, output files, and the commands necessary to run that step.
 
 Here's an example Snakefile that defines a simple workflow that concatenates two input files:
