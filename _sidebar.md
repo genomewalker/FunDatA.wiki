@@ -3,4 +3,5 @@
   - Gentle introduduction to Git
   - Workflows using BASH
 - Day 2
-  - Workflows using Snakemake
+  - [Excersise 1](Day2-Exercise1.md): Writing a simple workflow
+  - [Excersise 2](Day2-Exercise2.md): Writing a More Complex Workflow
