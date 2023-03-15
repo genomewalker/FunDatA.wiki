@@ -223,7 +223,7 @@ cd FunDatA
 
 The folder should have the following structure:
 ```
-.
+FunDatA
 ├── data
 │   ├── count
 │   │   ├── error.txt
@@ -235,11 +235,12 @@ The folder should have the following structure:
 │   └── mapping
 │       ├── sample1.fq.gz
 │       ├── sample2.fq.gz
+│       ├── sample3.fq.gz
 │       ├── SRS121011.1.bt2
 │       ├── SRS121011.2.bt2
 │       ├── SRS121011.3.bt2
 │       ├── SRS121011.4.bt2
-│       ├── SRS121011.fasta
+│       ├── SRS121011.fasta.gz
 │       ├── SRS121011.rev.1.bt2
 │       └── SRS121011.rev.2.bt2
 ├── day1
@@ -269,7 +270,24 @@ The folder should have the following structure:
 │   │   │   └── plot-hist.py
 │   │   └── Snakefile
 │   └── task3
+│       ├── config.yaml
+│       ├── data
+│       │   ├── sample1.fq.gz -> ../../../data/mapping/sample1.fq.gz
+│       │   ├── sample2.fq.gz -> ../../../data/mapping/sample2.fq.gz
+│       │   ├── sample3.fq.gz -> ../../../data/mapping/sample3.fq.gz
+│       │   ├── SRS121011.1.bt2 -> ../../../data/mapping/SRS121011.1.bt2
+│       │   ├── SRS121011.2.bt2 -> ../../../data/mapping/SRS121011.2.bt2
+│       │   ├── SRS121011.3.bt2 -> ../../../data/mapping/SRS121011.3.bt2
+│       │   ├── SRS121011.4.bt2 -> ../../../data/mapping/SRS121011.4.bt2
+│       │   ├── SRS121011.fasta.gz -> ../../../data/mapping/SRS121011.fasta.gz
+│       │   ├── SRS121011.rev.1.bt2 -> ../../../data/mapping/SRS121011.rev.1.bt2
+│       │   └── SRS121011.rev.2.bt2 -> ../../../data/mapping/SRS121011.rev.2.bt2
+│       ├── envs
+│       │   └── mapping.yaml
+│       ├── profile
+│       │   └── config.yaml
 │       ├── Snakefile
 │       └── Snakefile-wrapper
+├── LICENSE
 └── README.md
 ```
