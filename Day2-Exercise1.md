@@ -1,4 +1,10 @@
 ## Writing a Simple Snakemake Workflow.
+
+> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day2/exercise1  
+> **Data**: https://github.com/genomewalker/FunDatA/tree/main/day2/exercise1/data  
+> **Environment**: snakemake
+
+
  A workflow in [Snakemake](https://snakemake.readthedocs.io/en/stable/) is defined using a Snakefile, which is a text file that contains a set of rules. Each rule describes a step in the workflow, along with its input files, output files, and the commands necessary to run that step.
 
 Here's an example Snakefile that defines a simple workflow that concatenates two input files:

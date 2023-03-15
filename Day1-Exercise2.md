@@ -1,7 +1,8 @@
 ### A BASH script to map reads using Bowtie2
 
-> Source: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise2  
-> Data: https://github.com/genomewalker/FunDatA/tree/main/data/mapping
+> **Source**: https://github.com/genomewalker/FunDatA/tree/main/day1/exercise2  
+> **Data**: https://github.com/genomewalker/FunDatA/tree/main/data/mapping  
+> **Environment**: fundata
 
 
 This is a Bash script that takes command-line arguments, runs Bowtie2 to map reads, sorts the resulting BAM file with Samtools, and cleans up intermediate files. 
