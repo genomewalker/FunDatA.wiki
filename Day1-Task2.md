@@ -113,5 +113,5 @@ Are you comfortable with the concept of sorting a BAM file? Do you have any ques
 We can call this script as follows:
 
 ```
-./ mapping-and-sorting.sh -r ../../data/mapping/sample1.fq.gz -i ../../data/mapping/SRS121011 -t 2
+./mapping-and-sorting.sh -r ../../data/mapping/sample1.fq.gz -i ../../data/mapping/SRS121011 -t 2
 ```
