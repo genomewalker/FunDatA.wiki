@@ -137,14 +137,14 @@ You can execute the script as follows:
 If we would like to process multiple files in a folder named data, we can achieve this by using a `for` loop in Bash to iterate over all the files in the directory and execute the script for each file individually. Here's how you can do it:
 
 ```bash
-for file in ../../data/example*txt; do ./count.sh "${file}"; done
+for file in ../../data/count/example*txt; do ./count.sh "${file}"; done
 ```
 This command will iterate over all the files in the `data` directory and execute the script for each file individually, passing the file path as an argument to the script. The script will process each file and output the results to the console.
 
 If we want to speed up the process, we can run it in parallel using [GNU parallel](https://www.gnu.org/software/parallel/) as follows:
 
 ```bash
-parallel -j 4 ./count.sh {} ::: ../../data/example*
+parallel -j 4 ./count.sh {} ::: ../../data/count/example*
 ```
 Here we will run 4 parallel processes. 
 
