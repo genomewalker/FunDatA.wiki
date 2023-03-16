@@ -9,3 +9,7 @@ Welcome to the wiki for **Reproducible** data analysis and workflows module of t
   - [Task 1](Day2-Task1): Writing a simple workflow
   - [Task 2](Day2-Task2): Writing a More Complex Workflow
   - [Task3](Day2-Task3): Mapping reads using Bowtie2
+- Resources
+  - [Reproducible Research](Reproducible-Research)
+  - [Setting up a Project](Setting-up-a-project.md)
+   
