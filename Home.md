@@ -11,5 +11,5 @@ Welcome to the wiki for **Reproducible** data analysis and workflows module of t
   - [Task3](Day2-Task3): Mapping reads using Bowtie2
 - Resources
   - [Reproducible Research](Reproducible-Research)
-  - [Setting up a Project](Setting-up-a-project.md)
+  - [Setting up a Project](Setting-up-a-project)
    
